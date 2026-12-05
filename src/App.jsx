@@ -2089,6 +2089,38 @@ const DEFAULT_RECIPES = [
     ],
     notes: "Standard home-style version assembled from common technique, not from a specific cookbook; adjust spice and salt to taste.\n\nPROTEIN: Thighs stay juicier; breasts are leaner but dry out faster, so pull them at 165°F and don't over-marinate. 2 lb of boneless chicken is roughly 4 servings.\n\nCHAR: Scrape off the thick excess of marinade before cooking so the surface chars instead of steaming. If your broiler or air fryer doesn't brown well, finish for 1-2 minutes under the broiler.\n\nAIR FRYER: Times are estimates for a Breville Smart Oven Air Fryer; check at 10 minutes and adjust for piece size.\n\nMEAL PREP: Keeps 3-4 days refrigerated and reheats well in the air fryer. Cooked tikka pieces can go straight into the Butter Chicken sauce to make chicken tikka masala.\n\nKASURI METHI: Gives the restaurant flavor; optional.",
   },
+  {
+    id: "demo-65",
+    name: "Spiced Sugar Cookies (Rolled in Spiced Sugar)",
+    category: "Snack",
+    servings: 12,
+    prepTime: "20 min + 1 hr chilling",
+    cookTime: "12-14 min",
+    favorite: false,
+    ingredients: [
+      { amount: 100, unit: "g", name: "granulated sugar (for the spiced sugar)" },
+      { amount: 7, unit: "g", name: "cinnamon (spiced sugar)" },
+      { amount: 4, unit: "g", name: "allspice (spiced sugar)" },
+      { amount: 2, unit: "g", name: "nutmeg (spiced sugar)" },
+      { amount: 2, unit: "g", name: "instant espresso powder or super finely ground coffee (spiced sugar)" },
+      { amount: 1.5, unit: "g", name: "cardamom (spiced sugar)" },
+      { amount: 1, unit: "g", name: "ginger (spiced sugar)" },
+      { amount: 1, unit: "g", name: "coriander (spiced sugar)" },
+    ],
+    steps: [
+      "Whisk the flour, baking powder, salt and cinnamon together.",
+      "Cream the butter and sugar for a few minutes. Scrape the bowl.",
+      "Add the eggs one at a time, then the vanilla, scraping in between.",
+      "Add the dry ingredients in 2 or 3 parts, just until combined.",
+      "Scoop into 12 balls (blue scoop or 75g each) and chill at least 1 hour.",
+      "Heat the oven to 350°F.",
+      "Whisk the spices together, then whisk in the sugar.",
+      "Roll the cold dough balls in the spiced sugar right before baking.",
+      "Bake on the middle or upper rack, 12-14 minutes, until the edges are set and the centers still look a little underdone.",
+      "Cool completely on the tray.",
+    ],
+    notes: "INCOMPLETE: The source screenshots only showed the spiced sugar ingredients and the method. The dough ingredient amounts (flour, baking powder, salt, cinnamon, butter, sugar, eggs, vanilla) were not shown, so they are not listed above. Add them from the original post.\n\nSPICES: Use fresh spices; the author notes old, expired spices make a real difference. The espresso powder or very finely ground coffee is the author's preference.\n\nCHILL: Roll the balls in spiced sugar straight from the fridge, right before baking.",
+  },
 ];
 
 const UNITS = ["cup", "tbsp", "tsp", "oz", "lb", "g", "ml", "l", "piece", "slice", "clove", ""];
