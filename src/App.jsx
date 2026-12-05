@@ -2091,13 +2091,21 @@ const DEFAULT_RECIPES = [
   },
   {
     id: "demo-65",
-    name: "Spiced Sugar Cookies (Rolled in Spiced Sugar)",
+    name: "Bakery-Style Snickerdoodles",
     category: "Snack",
     servings: 12,
     prepTime: "20 min + 1 hr chilling",
     cookTime: "12-14 min",
     favorite: false,
     ingredients: [
+      { amount: 320, unit: "g", name: "all-purpose flour" },
+      { amount: 5, unit: "g", name: "baking powder" },
+      { amount: 4.5, unit: "g", name: "salt" },
+      { amount: 2, unit: "g", name: "cinnamon (dough)" },
+      { amount: 187, unit: "g", name: "butter, room temp" },
+      { amount: 295, unit: "g", name: "granulated sugar (dough)" },
+      { amount: 2, unit: "", name: "large eggs, room temp" },
+      { amount: 5, unit: "g", name: "vanilla extract" },
       { amount: 100, unit: "g", name: "granulated sugar (for the spiced sugar)" },
       { amount: 7, unit: "g", name: "cinnamon (spiced sugar)" },
       { amount: 4, unit: "g", name: "allspice (spiced sugar)" },
@@ -2119,7 +2127,8 @@ const DEFAULT_RECIPES = [
       "Bake on the middle or upper rack, 12-14 minutes, until the edges are set and the centers still look a little underdone.",
       "Cool completely on the tray.",
     ],
-    notes: "INCOMPLETE: The source screenshots only showed the spiced sugar ingredients and the method. The dough ingredient amounts (flour, baking powder, salt, cinnamon, butter, sugar, eggs, vanilla) were not shown, so they are not listed above. Add them from the original post.\n\nSPICES: Use fresh spices; the author notes old, expired spices make a real difference. The espresso powder or very finely ground coffee is the author's preference.\n\nCHILL: Roll the balls in spiced sugar straight from the fridge, right before baking.",
+    notes: "Makes 12 (about 75g dough each). The spiced sugar is for rolling the chilled dough balls right before baking.\n\nSPICES: Use fresh spices; the author notes old, expired spices make a real difference. The espresso powder or very finely ground coffee is the author's preference.\n\nCHILL: Roll the balls in spiced sugar straight from the fridge, right before baking.",
+
   },
 ];
 
