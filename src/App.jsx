@@ -2053,7 +2053,7 @@ const DEFAULT_RECIPES = [
       "Stir in the edamame, then mix everything together.",
       "Serve as is, or shape into onigiri.",
     ],
-    notes: "ONIGIRI: Shape while warm with wet hands and a pinch of salt.\n\nVERIFY: Prep and cook times, the edamame timing and the step order are best guesses. The source screenshot was cropped, so the first ingredient line may be missing. Check against the original source.",
+    notes: "ONIGIRI: Shape while warm with wet hands and a pinch of salt.\n\nVERIFY: Prep and cook times, the edamame timing and the exact step order are best guesses; the source post only listed ingredients, seasonings, and said to add water per the rice cooker after the seasonings. The video shows the chicken, shiitake and shredded carrot layered on top of the rice.",
   },
   {
     id: "demo-64",
