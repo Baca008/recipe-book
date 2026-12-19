@@ -2195,6 +2195,7 @@ const css = `
     --text-dim: #6a4a20;
   }
 
+  html, body { overflow-x: hidden; max-width: 100%; overscroll-behavior-x: none; }
   body { background: var(--bg); color: var(--text); font-family: 'Lato', sans-serif; }
 
   ::-webkit-scrollbar { width: 6px; }
@@ -2366,7 +2367,7 @@ const css = `
   .detail-overlay {
     position: fixed; inset: 0;
     background: rgba(60,30,0,0.35);
-    z-index: 200; display: flex; align-items: flex-start; justify-content: flex-end;
+    z-index: 200; display: flex; overflow: hidden; touch-action: pan-y; align-items: flex-start; justify-content: flex-end;
     backdrop-filter: blur(4px);
   }
   .detail-panel {
@@ -2374,7 +2375,8 @@ const css = `
     background: var(--surface);
     border-left: 1px solid var(--border);
     overflow-y: auto; overflow-x: hidden; padding: 16px; box-sizing: border-box;
-    overflow-wrap: anywhere;
+    overflow-wrap: anywhere; max-width: 100%;
+    touch-action: pan-y; overscroll-behavior-x: none;
     animation: slideIn 0.25s ease;
     box-shadow: -8px 0 32px rgba(100,60,0,0.12);
   }
