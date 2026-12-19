@@ -2282,9 +2282,8 @@ const css = `
 
   .category-tabs {
     display: flex; gap: 6px; padding: 10px 12px;
-    overflow-x: auto; scrollbar-width: none;
+    flex-wrap: wrap;
     border-bottom: 1px solid var(--border);
-    -webkit-overflow-scrolling: touch;
   }
   .category-tabs::-webkit-scrollbar { display: none; }
   .cat-tab {
@@ -2374,7 +2373,8 @@ const css = `
     width: 100vw; height: 100vh;
     background: var(--surface);
     border-left: 1px solid var(--border);
-    overflow-y: auto; padding: 16px;
+    overflow-y: auto; overflow-x: hidden; padding: 16px; box-sizing: border-box;
+    overflow-wrap: anywhere;
     animation: slideIn 0.25s ease;
     box-shadow: -8px 0 32px rgba(100,60,0,0.12);
   }
@@ -2431,7 +2431,9 @@ const css = `
     font-size: 0.88rem;
   }
   .ing-amount { color: var(--gold-light); font-weight: 700; min-width: 60px; }
-  .ing-name { color: var(--text); flex: 1; }
+  .ing-name { color: var(--text); flex: 1; min-width: 0; }
+  .step-item > span:last-child, .detail-meta { min-width: 0; }
+  .detail-meta { flex-wrap: wrap; }
 
   .step-list { display: flex; flex-direction: column; gap: 10px; }
   .step-item {
