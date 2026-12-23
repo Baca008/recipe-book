@@ -2130,6 +2130,38 @@ const DEFAULT_RECIPES = [
     notes: "Makes 12 (about 75g dough each). The spiced sugar is for rolling the chilled dough balls right before baking.\n\nSPICES: Use fresh spices; the author notes old, expired spices make a real difference. The espresso powder or very finely ground coffee is the author's preference.\n\nCHILL: Roll the balls in spiced sugar straight from the fridge, right before baking.",
 
   },
+  {
+    id: "demo-66",
+    name: "Thin, Crispy Chewy Chocolate Chip Cookie",
+    category: "Dessert",
+    servings: 12,
+    prepTime: "15 min + 15 min rest",
+    cookTime: "11-13 min",
+    favorite: false,
+    ingredients: [
+      { amount: 100, unit: "g", name: "dark brown sugar" },
+      { amount: 80, unit: "g", name: "white sugar" },
+      { amount: 113, unit: "g", name: "salted butter, melted and cooled" },
+      { amount: 18, unit: "g", name: "egg yolk" },
+      { amount: 15, unit: "g", name: "heavy cream" },
+      { amount: 5, unit: "g", name: "vanilla extract" },
+      { amount: 150, unit: "g", name: "all-purpose flour" },
+      { amount: 2, unit: "g", name: "baking soda" },
+      { amount: 1, unit: "g", name: "salt" },
+      { amount: 140, unit: "g", name: "bittersweet chocolate" },
+      { amount: 1, unit: "pinch", name: "flaky sea salt, for topping" },
+    ],
+    steps: [
+      "Whisk the melted, cooled butter with both sugars.",
+      "Whisk in the egg yolk, heavy cream and vanilla.",
+      "Mix in the flour, baking soda and salt just until combined, then fold in the chocolate.",
+      "Rest the dough 15 minutes so the flour hydrates.",
+      "Heat the oven to 350°F. Scoop 50g balls onto a lined sheet, spaced well apart, and top each with flaky salt.",
+      "Bake 11-13 minutes, banging the pan on the counter at 9 minutes and again when they come out.",
+      "Cool on the pan 5 minutes. The edges crisp as the sugar sets.",
+    ],
+    notes: "Dark brown sugar holds water for a chewy center; white sugar helps crisp the edges. Melted butter keeps them dense, not cakey. Yolk and cream add fat without the drying whites.\n\nAdapted from a video recipe. The mixing order is filled in; the flaky salt is our addition.",
+  },
 ];
 
 const UNITS = ["cup", "tbsp", "tsp", "oz", "lb", "g", "ml", "l", "piece", "slice", "clove", ""];
